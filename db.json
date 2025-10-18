@@ -1,0 +1,33 @@
+{
+  "consultations": [
+    {
+      "id": "C1",
+      "patientId": "P123",
+      "doctorId": "D456",
+      "title": "Headache consult"
+    },
+    {
+      "id": "C2",
+      "patientId": "P789",
+      "doctorId": "D012",
+      "title": "Medication side effects"
+    }
+  ],
+  "messages": [
+    {"id":"m1","consultationId":"C1","author":"P123","role":"patient","content":"Hi doctor, I've had a headache since morning.","timestamp":"2025-10-10T09:00:00Z"},
+    {"id":"m2","consultationId":"C1","author":"D456","role":"doctor","content":"Sorry to hear that. Can you describe the pain?","timestamp":"2025-10-10T09:05:00Z"},
+    {"id":"m3","consultationId":"C1","author":"P123","role":"patient","content":"It's a throbbing pain behind my left eye.","timestamp":"2025-10-10T09:10:00Z"},
+    {"id":"m4","consultationId":"C1","author":"D456","role":"doctor","content":"Any nausea or light sensitivity?","timestamp":"2025-10-10T09:15:00Z"},
+    {"id":"m5","consultationId":"C1","author":"P123","role":"patient","content":"A little sensitive to light.","timestamp":"2025-10-10T09:20:00Z"},
+    {"id":"m6","consultationId":"C1","author":"D456","role":"doctor","content":"Okay. Try resting in a dark room and avoid screens. If worse, go to ER.","timestamp":"2025-10-10T09:25:00Z"},
+
+    {"id":"m7","consultationId":"C2","author":"P789","role":"patient","content":"I started the new med and feel dizzy.","timestamp":"2025-10-11T14:00:00Z"},
+    {"id":"m8","consultationId":"C2","author":"D012","role":"doctor","content":"Which medication and dose?","timestamp":"2025-10-11T14:05:00Z"},
+    {"id":"m9","consultationId":"C2","author":"P789","role":"patient","content":"DrugX 10mg, taken this morning.","timestamp":"2025-10-11T14:10:00Z"},
+    {"id":"m10","consultationId":"C2","author":"D012","role":"doctor","content":"Okay — dizziness can be a side effect. Any fainting?","timestamp":"2025-10-11T14:15:00Z"},
+    {"id":"m11","consultationId":"C2","author":"P789","role":"patient","content":"No fainting, just lightheaded.","timestamp":"2025-10-11T14:20:00Z"},
+    {"id":"m12","consultationId":"C2","author":"D012","role":"doctor","content":"Please stop taking it for now and we'll review alternatives.","timestamp":"2025-10-11T14:25:00Z"},
+    {"id":"m13","consultationId":"C2","author":"P789","role":"patient","content":"Thanks, I'll stop and report back.","timestamp":"2025-10-11T14:30:00Z"},
+    {"id":"m14","consultationId":"C2","author":"D012","role":"doctor","content":"You're welcome — contact us if symptoms worsen.","timestamp":"2025-10-11T14:35:00Z"}
+  ]
+}
